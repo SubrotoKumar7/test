@@ -49,3 +49,7 @@ video{
 .gender-section{
     padding: 5px 0;
 }
+.left-border{
+    border-left: 5px solid royalblue;
+    padding: 10px;
+}

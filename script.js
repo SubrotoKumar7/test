@@ -1,3 +1,4 @@
+// selector
 const clockEl = document.getElementById('time');
 
 // add time into element

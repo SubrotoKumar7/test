@@ -68,3 +68,8 @@ video{
     border-right: 5px solid seagreen;
     padding: 10px;
 }
+.vertical{
+    writing-mode: vertical-lr;
+    position: absolute;
+    right: 0;
+}
